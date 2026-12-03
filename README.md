@@ -18,7 +18,7 @@ Some concepts I'm focusing on are:
 📊 Data Modeling – Understanding how tables and relationships are structured.
 
 
-🔍 What I explored through this project: 12 Business problems,12 MySQL Queries
+🔍 What I explored through this project: 13 Business problems,13 MySQL Queries
 •	  “I’m planning warehouse capacity for next year. Which cities actually drive our orders?”
 	    Solution : List the top 10 cities by number of orders, with each city’s % share of all orders.
 •	“Social media is full of ‘30-minute delivery took 2 hours’. Is it everywhere, or one city?”
@@ -34,6 +34,7 @@ Solution : Rank phlebotomists within each city by completed collections. Return 
 •	“For our ‘Save with generics’ campaign I need proof. How often do customers switch, and how much do they save?”
 Solution : By category, find items switched to a cheaper generic, the % switched, and total customer savings.
 
+......
 
 Behind the project:
 9 interconnected relational tables
